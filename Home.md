@@ -1,7 +1,7 @@
 Welcome to the swdt-class-pub wiki!
 
 * [Installing Ubuntu](http://knuth.luther.edu/~leekent/stories/installing-linux-in-our-lab.html)
-* [Common errors](Common_errors)
+* [Common problems](Common_problems)
 
 ## References
 
