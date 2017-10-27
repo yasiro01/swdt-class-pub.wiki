@@ -4,6 +4,12 @@ When starting Ubuntu, you may see a blue screen instead of the usual desktop. Yo
 
 See [linux - How to switch between tty and xorg session - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/167386/how-to-switch-between-tty-and-xorg-session).
 
+## Display resolution
+
+Ubuntu may not offer your preferred aspect ration by default. You may add it manually to the list of options.
+
+See [display - Why can't I see 16:9 aspect ratios? - Ask Ubuntu](https://askubuntu.com/questions/712564/why-cant-i-see-169-aspect-ratios)
+
 ## Cannot install/remove anything because of click
 
 When using apt-get you may see an error message stating that package click-0.43 could not be removed. try the following commands:
